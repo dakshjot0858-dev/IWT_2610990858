@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Accessible Student Page</title>
+<style>
+body { font-family: Arial; font-size: 18px; color: #000; background: #fff; }
+a:focus, input:focus, button:focus, select:focus { outline: 3px solid orange; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 10px; top: 10px; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to main content</a>
+<header>
+<h1>Student Portal</h1>
+<nav aria-label="Main navigation">
+<a href="#main">Home</a> |
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<h2>Welcome</h2>
+<img src="https://picsum.photos/300/150" alt="Students sitting in the college
+campus">
+<h2 id="contact">Contact Form</h2>
+<form action="#">
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name" required aria-required="true"><br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required><br><br>
+<label for="dept">Department:</label>
+<select id="dept" name="dept">
+<option>CSE</option>
+<option>ECE</option>
+</select><br><br>
+<button type="submit">Send</button>
+</form>
+</main>
+<footer>
+<p>&copy; 2026 Student Portal</p>
+</footer>
+</body>
+</html>
